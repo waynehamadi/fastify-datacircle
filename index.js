@@ -9,7 +9,7 @@ const fp = require('fastify-plugin')
 const BASE_URL = 'https://api.datacircle.dev/v1'
 
 /** This package's version, sent in each call's User-Agent. */
-const VERSION = '0.1.0'
+const VERSION = '0.1.1'
 
 /**
  * A call that failed, as Fastify's errors are: a route that throws it answers with its statusCode and the API's own words,

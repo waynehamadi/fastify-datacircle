@@ -4,7 +4,7 @@ Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on 
 
 Our website: https://datacircle.dev
 
-This package is a Fastify plugin. The plugin gives your app `fastify.datacircle`. `fastify.datacircle` calls Datacircle's open API at https://api.datacircle.dev/v1. You need no key and no account.
+This package is a Fastify plugin. The plugin adds a `fastify.datacircle` object to your app. `fastify.datacircle` calls Datacircle's open API at https://api.datacircle.dev/v1. You need no key and no account.
 
 | Method | What the method gives | Call |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ await fastify.register(fastifyDatacircle)
 const { plans } = await fastify.datacircle.searchPlans({ query: 'bright data', sort: 'price', limit: 5 })
 ```
 
-The plugin is wrapped in `fastify-plugin`, so `fastify.datacircle` is on every route and plugin of your app. In TypeScript, `fastify.datacircle` is typed once you import the package.
+We wrap the plugin in `fastify-plugin`. Every route and plugin of your app can then use `fastify.datacircle`. In TypeScript, import the package to get the types of `fastify.datacircle`.
 
 ## Errors
 
@@ -78,7 +78,7 @@ fastify.register(require('fastify-datacircle'), {
 })
 ```
 
-Each method also takes `{ signal }`, an `AbortSignal`, to stop the call.
+Each method takes `{ signal }`, an `AbortSignal`, to stop the call.
 
 To call the API outside Fastify, use the client alone:
 

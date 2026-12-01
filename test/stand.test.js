@@ -64,7 +64,7 @@ test('the plugin: fastify.datacircle, each call, gzip asked and unpacked, the pa
   assert.equal(apis[0].slug, 'email-finder')
   const last = seen.at(-1)
   assert.ok(last.gzip, 'asked for gzip')
-  assert.match(last.agent, /^fastify-datacircle\/0\.1\.0$/)
+  assert.match(last.agent, /^fastify-datacircle\/0\.1\.1$/)
   assert.equal((await fastify.datacircle.bestPlans('email-finder', { limit: 3 })).q, '?limit=3')
   assert.equal((await fastify.datacircle.bestPlans('email-finder')).q, '')
   assert.equal((await fastify.datacircle.searchPlans({ api: 'Employee email', query: 'bright data', sort: 'price', limit: 5, offset: 10 })).q,
