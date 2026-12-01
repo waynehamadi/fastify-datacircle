@@ -1,0 +1,50 @@
+{
+  "name": "fastify-datacircle",
+  "version": "0.1.0",
+  "description": "Find the best GTM APIs. GTM means go-to-market. GTM APIs are the APIs sales and marketing teams use. A Fastify plugin for Datacircle's open API. List every API and see which provider ranks first on each one. Search every provider's pricing plans. See where a provider ranks. No API key needed.",
+  "keywords": [
+    "fastify",
+    "fastify-plugin",
+    "api-client",
+    "gtm",
+    "gtm-apis",
+    "api",
+    "api-directory",
+    "api-pricing",
+    "b2b-data",
+    "data-enrichment",
+    "datacircle"
+  ],
+  "homepage": "https://datacircle.dev",
+  "bugs": {
+    "url": "https://github.com/waynehamadi/fastify-datacircle/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waynehamadi/fastify-datacircle.git"
+  },
+  "license": "MIT",
+  "author": "Datacircle <wayne@datacircle.dev> (https://datacircle.dev)",
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "types/index.d.ts",
+  "files": [
+    "index.js",
+    "types/index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test test/stand.test.js && tsc -p test/tsconfig.json",
+    "test:live": "node --test test/live.test.js"
+  },
+  "dependencies": {
+    "fastify-plugin": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "fastify": "^5.6.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
